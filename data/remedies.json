@@ -1,0 +1,239 @@
+{
+  "Healthy": {
+    "en": {
+      "organic_treatment": "No treatment needed. Your plant is healthy!",
+      "chemical_treatment": "None required.",
+      "preventive_measures": "Continue regular watering, proper spacing, and crop rotation. Use organic compost to maintain soil health.",
+      "severity_level": "none"
+    },
+    "hi": {
+      "organic_treatment": "किसी उपचार की आवश्यकता नहीं है। आपका पौधा स्वस्थ है!",
+      "chemical_treatment": "कोई आवश्यकता नहीं।",
+      "preventive_measures": "नियमित पानी देना, उचित दूरी और फसल चक्र जारी रखें। मिट्टी का स्वास्थ्य बनाए रखने के लिए जैविक खाद का उपयोग करें।",
+      "severity_level": "none"
+    },
+    "mr": {
+      "organic_treatment": "कोणत्याही उपचाराची आवश्यकता नाही. तुमचे झाड निरोगी आहे!",
+      "chemical_treatment": "आवश्यकता नाही.",
+      "preventive_measures": "नियमित पाणी देणे, योग्य अंतर आणि पीक फेरबदल सुरू ठेवा. मातीचे आरोग्य राखण्यासाठी सेंद्रिय खत वापरा.",
+      "severity_level": "none"
+    },
+    "reference_urls": []
+  },
+  "Late_blight": {
+    "en": {
+      "organic_treatment": "Remove and destroy infected leaves. Apply copper-based fungicide spray (Bordeaux mixture). Use neem oil spray (5ml/L) as preventive.",
+      "chemical_treatment": "Apply Mancozeb (2.5g/L) or Metalaxyl + Mancozeb (Ridomil Gold) at first sign of infection. Repeat every 7-10 days.",
+      "preventive_measures": "Avoid overhead irrigation. Ensure good air circulation. Use resistant varieties. Remove volunteer plants. Apply fungicide preventively in humid conditions.",
+      "severity_level": "high"
+    },
+    "hi": {
+      "organic_treatment": "संक्रमित पत्तियों को हटाएं और नष्ट करें। कॉपर आधारित कवकनाशी स्प्रे (बोर्डो मिश्रण) लगाएं। निवारक के रूप में नीम तेल स्प्रे (5ml/L) का उपयोग करें।",
+      "chemical_treatment": "संक्रमण के पहले संकेत पर मैन्कोज़ेब (2.5g/L) या मेटालैक्सिल + मैन्कोज़ेब (रिडोमिल गोल्ड) लगाएं। हर 7-10 दिनों में दोहराएं।",
+      "preventive_measures": "ऊपर से सिंचाई से बचें। अच्छे वायु संचालन को सुनिश्चित करें। प्रतिरोधी किस्मों का उपयोग करें। स्वयंसेवक पौधों को हटाएं।",
+      "severity_level": "high"
+    },
+    "mr": {
+      "organic_treatment": "संक्रमित पाने काढून नष्ट करा. तांबे आधारित बुरशीनाशक फवारणी (बोर्डो मिश्रण) करा. प्रतिबंधात्मक म्हणून कडुलिंबाचे तेल फवारणी (5ml/L) वापरा.",
+      "chemical_treatment": "संक्रमणाच्या पहिल्या लक्षणावर मॅन्कोझेब (2.5g/L) किंवा मेटालॅक्सिल + मॅन्कोझेब (रिडोमिल गोल्ड) लावा. दर 7-10 दिवसांनी पुन्हा करा.",
+      "preventive_measures": "वरून सिंचन टाळा. चांगले हवा परिसंचरण सुनिश्चित करा. प्रतिरोधक वाणांचा वापर करा.",
+      "severity_level": "high"
+    },
+    "reference_urls": [
+      "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/DISEASES/lateblight.html",
+      "https://extension.umn.edu/disease-management/late-blight"
+    ]
+  },
+  "Early_blight": {
+    "en": {
+      "organic_treatment": "Remove lower infected leaves. Apply Trichoderma-based bio-fungicide. Spray neem oil solution (3-5ml/L water).",
+      "chemical_treatment": "Apply Chlorothalonil (2g/L) or Mancozeb (2.5g/L). Alternate with Azoxystrobin for resistance management.",
+      "preventive_measures": "Mulch around plant base. Avoid wetting leaves during irrigation. Practice 3-year crop rotation with non-solanaceous crops.",
+      "severity_level": "medium"
+    },
+    "hi": {
+      "organic_treatment": "निचली संक्रमित पत्तियों को हटाएं। ट्राइकोडर्मा आधारित जैव-कवकनाशी लगाएं। नीम तेल का घोल (3-5ml/L) छिड़कें।",
+      "chemical_treatment": "क्लोरोथालोनिल (2g/L) या मैन्कोज़ेब (2.5g/L) लगाएं। प्रतिरोध प्रबंधन के लिए एज़ोक्सीस्ट्रोबिन के साथ बारी-बारी से उपयोग करें।",
+      "preventive_measures": "पौधे के आधार के चारों ओर मल्च करें। सिंचाई के दौरान पत्तियों को गीला करने से बचें। 3-वर्षीय फसल चक्र अपनाएं।",
+      "severity_level": "medium"
+    },
+    "mr": {
+      "organic_treatment": "खालची संक्रमित पाने काढा. ट्रायकोडर्मा आधारित जैव-बुरशीनाशक लावा. कडुलिंबाचे तेल द्रावण (3-5ml/L) फवारा.",
+      "chemical_treatment": "क्लोरोथॅलोनिल (2g/L) किंवा मॅन्कोझेब (2.5g/L) लावा. प्रतिरोध व्यवस्थापनासाठी अॅझॉक्सिस्ट्रोबिनसह पर्यायाने वापरा.",
+      "preventive_measures": "झाडाच्या पायाभोवती आच्छादन करा. सिंचन करताना पाने ओली करणे टाळा. 3 वर्षांचे पीक फेरबदल करा.",
+      "severity_level": "medium"
+    },
+    "reference_urls": [
+      "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/DISEASES/earlyblight.html",
+      "https://extension.umn.edu/disease-management/early-blight-tomato-and-potato"
+    ]
+  },
+  "Bacterial_spot": {
+    "en": {
+      "organic_treatment": "Apply copper hydroxide spray (2g/L). Remove severely infected plants. Use Bacillus subtilis-based bio-bactericide.",
+      "chemical_treatment": "Spray Streptomycin sulphate (0.5g/L) + Copper oxychloride (3g/L). Apply at 7-day intervals.",
+      "preventive_measures": "Use certified disease-free seeds. Avoid overhead watering. Disinfect tools between plants. Use resistant varieties.",
+      "severity_level": "medium"
+    },
+    "hi": {
+      "organic_treatment": "कॉपर हाइड्रॉक्साइड स्प्रे (2g/L) लगाएं। गंभीर रूप से संक्रमित पौधों को हटाएं। बैसिलस सबटिलिस आधारित जैव-जीवाणुनाशक का उपयोग करें।",
+      "chemical_treatment": "स्ट्रेप्टोमाइसिन सल्फेट (0.5g/L) + कॉपर ऑक्सीक्लोराइड (3g/L) का छिड़काव करें। 7-दिन के अंतराल पर लगाएं।",
+      "preventive_measures": "प्रमाणित रोग-मुक्त बीजों का उपयोग करें। ऊपर से पानी देने से बचें। पौधों के बीच उपकरणों को कीटाणुरहित करें।",
+      "severity_level": "medium"
+    },
+    "mr": {
+      "organic_treatment": "कॉपर हायड्रॉक्साईड फवारणी (2g/L) करा. गंभीरपणे संक्रमित झाडे काढा. बॅसिलस सबटिलिस आधारित जैव-जीवाणूनाशक वापरा.",
+      "chemical_treatment": "स्ट्रेप्टोमायसिन सल्फेट (0.5g/L) + कॉपर ऑक्सिक्लोराईड (3g/L) फवारा. 7 दिवसांच्या अंतराने लावा.",
+      "preventive_measures": "प्रमाणित रोगमुक्त बियाणे वापरा. वरून पाणी देणे टाळा. झाडांमध्ये साधने निर्जंतुक करा.",
+      "severity_level": "medium"
+    },
+    "reference_urls": [
+      "https://www.koppert.com/plant-diseases/bacterial-spot/",
+      "https://ipm.ucanr.edu/agriculture/tomato/bacterial-spot/"
+    ]
+  },
+  "Powdery_mildew": {
+    "en": {
+      "organic_treatment": "Spray milk solution (1:9 milk to water ratio). Apply sulfur-based fungicide. Use potassium bicarbonate (3g/L) spray.",
+      "chemical_treatment": "Apply Dinocap (1ml/L) or Carbendazim (1g/L). For severe cases, use Hexaconazole (2ml/L).",
+      "preventive_measures": "Increase plant spacing for air flow. Avoid excess nitrogen fertilizer. Water at base, not overhead. Prune dense foliage.",
+      "severity_level": "medium"
+    },
+    "hi": {
+      "organic_treatment": "दूध का घोल (1:9 दूध से पानी) छिड़कें। सल्फर आधारित कवकनाशी लगाएं। पोटेशियम बाइकार्बोनेट (3g/L) स्प्रे करें।",
+      "chemical_treatment": "डाइनोकैप (1ml/L) या कार्बेन्डाज़िम (1g/L) लगाएं। गंभीर मामलों में, हेक्साकोनाज़ोल (2ml/L) का उपयोग करें।",
+      "preventive_measures": "हवा के प्रवाह के लिए पौधों के बीच की दूरी बढ़ाएं। अत्यधिक नाइट्रोजन उर्वरक से बचें। ऊपर से नहीं, आधार पर पानी दें।",
+      "severity_level": "medium"
+    },
+    "mr": {
+      "organic_treatment": "दुधाचे द्रावण (1:9 दूध ते पाणी) फवारा. सल्फर आधारित बुरशीनाशक लावा. पोटॅशियम बायकार्बोनेट (3g/L) फवारा.",
+      "chemical_treatment": "डायनोकॅप (1ml/L) किंवा कार्बेन्डाझिम (1g/L) लावा. गंभीर प्रकरणांसाठी, हेक्साकोनाझोल (2ml/L) वापरा.",
+      "preventive_measures": "हवा प्रवाहासाठी झाडांमधील अंतर वाढवा. अतिरिक्त नायट्रोजन खत टाळा. वरून नव्हे, तळाशी पाणी द्या.",
+      "severity_level": "medium"
+    },
+    "reference_urls": [
+      "https://www.koppert.com/plant-diseases/powdery-mildew/",
+      "https://ipm.ucanr.edu/home-and-landscape/powdery-mildew-on-vegetables/pest-notes/"
+    ]
+  },
+  "Black_rot": {
+    "en": {
+      "organic_treatment": "Remove and burn infected debris. Apply copper-based spray (Bordeaux mixture 1%). Use Trichoderma viride soil treatment.",
+      "chemical_treatment": "Spray Mancozeb (2.5g/L) or Copper oxychloride (3g/L) at early infection stage. Repeat at 10-day intervals.",
+      "preventive_measures": "Use hot water seed treatment (50°C for 25 min). Practice crop rotation with non-cruciferous crops. Remove plant debris after harvest.",
+      "severity_level": "high"
+    },
+    "hi": {
+      "organic_treatment": "संक्रमित कचरे को हटाएं और जलाएं। कॉपर आधारित स्प्रे (बोर्डो मिश्रण 1%) लगाएं। ट्राइकोडर्मा विरिडे मिट्टी उपचार का उपयोग करें।",
+      "chemical_treatment": "प्रारंभिक संक्रमण चरण में मैन्कोज़ेब (2.5g/L) या कॉपर ऑक्सीक्लोराइड (3g/L) का छिड़काव करें। 10 दिन के अंतराल पर दोहराएं।",
+      "preventive_measures": "गर्म पानी से बीज उपचार (50°C 25 मिनट) का उपयोग करें। गैर-क्रूसिफेरस फसलों के साथ फसल चक्र अपनाएं।",
+      "severity_level": "high"
+    },
+    "mr": {
+      "organic_treatment": "संक्रमित कचरा काढून जाळा. तांबे आधारित फवारणी (बोर्डो मिश्रण 1%) करा. ट्रायकोडर्मा विरिडे माती उपचार वापरा.",
+      "chemical_treatment": "सुरुवातीच्या संक्रमण अवस्थेत मॅन्कोझेब (2.5g/L) किंवा कॉपर ऑक्सिक्लोराईड (3g/L) फवारा. 10 दिवसांच्या अंतराने पुन्हा करा.",
+      "preventive_measures": "गरम पाण्याने बीज उपचार (50°C 25 मिनिटे) वापरा. गैर-क्रूसीफेरस पिकांसह पीक फेरबदल करा.",
+      "severity_level": "high"
+    },
+    "reference_urls": [
+      "https://ipm.ucanr.edu/agriculture/cole-crops/black-rot/",
+      "https://www.canr.msu.edu/ipm/diseases/black_rot"
+    ]
+  },
+  "Rust": {
+    "en": {
+      "organic_treatment": "Remove and destroy infected leaves. Apply sulfur dust or sulfur-based spray. Use neem oil (5ml/L) as preventive.",
+      "chemical_treatment": "Spray Propiconazole (1ml/L) or Tebuconazole (1ml/L). Apply at early infection stage and repeat at 14-day intervals.",
+      "preventive_measures": "Ensure adequate plant spacing. Avoid overhead irrigation. Remove alternate host weeds. Use rust-resistant varieties.",
+      "severity_level": "medium"
+    },
+    "hi": {
+      "organic_treatment": "संक्रमित पत्तियों को हटाएं और नष्ट करें। सल्फर धूल या सल्फर आधारित स्प्रे लगाएं। निवारक के रूप में नीम तेल (5ml/L) का उपयोग करें।",
+      "chemical_treatment": "प्रोपिकोनाज़ोल (1ml/L) या टेबुकोनाज़ोल (1ml/L) का छिड़काव करें। प्रारंभिक संक्रमण चरण में लगाएं और 14 दिन के अंतराल पर दोहराएं।",
+      "preventive_measures": "पर्याप्त पौधों की दूरी सुनिश्चित करें। ऊपर से सिंचाई से बचें। वैकल्पिक होस्ट खरपतवारों को हटाएं।",
+      "severity_level": "medium"
+    },
+    "mr": {
+      "organic_treatment": "संक्रमित पाने काढून नष्ट करा. सल्फर पावडर किंवा सल्फर आधारित फवारणी करा. प्रतिबंधात्मक म्हणून कडुलिंबाचे तेल (5ml/L) वापरा.",
+      "chemical_treatment": "प्रोपीकोनाझोल (1ml/L) किंवा टेब्युकोनाझोल (1ml/L) फवारा. सुरुवातीच्या संक्रमण अवस्थेत लावा आणि 14 दिवसांच्या अंतराने पुन्हा करा.",
+      "preventive_measures": "पुरेसे झाड अंतर सुनिश्चित करा. वरून सिंचन टाळा. पर्यायी यजमान तण काढा.",
+      "severity_level": "medium"
+    },
+    "reference_urls": [
+      "https://www.britannica.com/science/rust",
+      "https://www.rhs.org.uk/disease/rust-diseases"
+    ]
+  },
+  "Brown_spot": {
+    "en": {
+      "organic_treatment": "Apply Pseudomonas fluorescens bio-agent (10g/L). Use Trichoderma harzianum seed treatment. Spray neem oil (3ml/L).",
+      "chemical_treatment": "Spray Carbendazim (1g/L) or Mancozeb (2.5g/L) at first appearance of symptoms. Apply Propiconazole (1ml/L) for severe infection.",
+      "preventive_measures": "Use balanced fertilization (avoid potassium deficiency). Maintain proper water management. Use resistant varieties. Remove crop residue.",
+      "severity_level": "medium"
+    },
+    "hi": {
+      "organic_treatment": "स्यूडोमोनास फ्लोरेसेंस जैव-एजेंट (10g/L) लगाएं। ट्राइकोडर्मा हार्जिएनम बीज उपचार का उपयोग करें। नीम तेल (3ml/L) छिड़कें।",
+      "chemical_treatment": "लक्षणों के पहले दिखने पर कार्बेन्डाज़िम (1g/L) या मैन्कोज़ेब (2.5g/L) छिड़कें। गंभीर संक्रमण के लिए प्रोपिकोनाज़ोल (1ml/L) लगाएं।",
+      "preventive_measures": "संतुलित उर्वरीकरण का उपयोग करें (पोटेशियम की कमी से बचें)। उचित जल प्रबंधन बनाए रखें।",
+      "severity_level": "medium"
+    },
+    "mr": {
+      "organic_treatment": "स्यूडोमोनास फ्लोरोसेन्स जैव-एजंट (10g/L) लावा. ट्रायकोडर्मा हार्झिएनम बीज उपचार वापरा. कडुलिंबाचे तेल (3ml/L) फवारा.",
+      "chemical_treatment": "लक्षणे दिसताच कार्बेन्डाझिम (1g/L) किंवा मॅन्कोझेब (2.5g/L) फवारा. गंभीर संक्रमणासाठी प्रोपीकोनाझोल (1ml/L) लावा.",
+      "preventive_measures": "संतुलित खतांचा वापर करा (पोटॅशियमची कमतरता टाळा). योग्य पाणी व्यवस्थापन ठेवा.",
+      "severity_level": "medium"
+    },
+    "reference_urls": [
+      "https://doa.gov.lk/rrdi_ricediseases_brownspot/",
+      "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/brown-spot"
+    ]
+  },
+  "Yellow": {
+    "en": {
+      "organic_treatment": "Remove and destroy infected plants immediately. Use reflective mulches to repel whitefly vectors. Apply neem oil spray (5ml/L).",
+      "chemical_treatment": "Control whitefly vectors with Imidacloprid (0.3ml/L) or Thiamethoxam (0.2g/L). No chemical cure for the virus itself.",
+      "preventive_measures": "Use virus-free transplants. Install yellow sticky traps for whitefly monitoring. Use insect-proof nursery nets. Plant resistant varieties.",
+      "severity_level": "high"
+    },
+    "hi": {
+      "organic_treatment": "संक्रमित पौधों को तुरंत हटाएं और नष्ट करें। व्हाइटफ्लाई वाहकों को दूर करने के लिए परावर्तक मल्च का उपयोग करें। नीम तेल (5ml/L) छिड़कें।",
+      "chemical_treatment": "इमिडाक्लोप्रिड (0.3ml/L) या थियामेथोक्सम (0.2g/L) से व्हाइटफ्लाई वाहकों को नियंत्रित करें। वायरस का कोई रासायनिक इलाज नहीं है।",
+      "preventive_measures": "वायरस-मुक्त प्रत्यारोपण का उपयोग करें। व्हाइटफ्लाई निगरानी के लिए पीले चिपचिपे जाल लगाएं।",
+      "severity_level": "high"
+    },
+    "mr": {
+      "organic_treatment": "संक्रमित झाडे लगेच काढून नष्ट करा. पांढऱ्या माशीला दूर करण्यासाठी परावर्तक आच्छादन वापरा. कडुलिंबाचे तेल (5ml/L) फवारा.",
+      "chemical_treatment": "इमिडाक्लोप्रिड (0.3ml/L) किंवा थायमेथोक्सम (0.2g/L) ने पांढऱ्या माशी वाहकांना नियंत्रित करा. विषाणूवर कोणताही रासायनिक उपाय नाही.",
+      "preventive_measures": "विषाणूमुक्त रोपे वापरा. पांढऱ्या माशी निरीक्षणासाठी पिवळे चिकट सापळे लावा.",
+      "severity_level": "high"
+    },
+    "reference_urls": [
+      "https://agriculture.vic.gov.au/biosecurity/plant-diseases/vegetable-diseases/tomato-yellow-leaf-curl-virus",
+      "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/"
+    ]
+  },
+  "Mosaic": {
+    "en": {
+      "organic_treatment": "Remove and destroy infected plants. Wash hands and tools with milk or soap solution before handling healthy plants. Use resistant varieties.",
+      "chemical_treatment": "No chemical treatment available for mosaic virus. Focus on vector control: spray Imidacloprid (0.3ml/L) against aphids.",
+      "preventive_measures": "Use certified virus-free seeds. Control aphid vectors. Avoid tobacco use near plants (TMV). Remove weeds that serve as alternate hosts.",
+      "severity_level": "high"
+    },
+    "hi": {
+      "organic_treatment": "संक्रमित पौधों को हटाएं और नष्ट करें। स्वस्थ पौधों को संभालने से पहले दूध या साबुन के घोल से हाथ और उपकरण धोएं।",
+      "chemical_treatment": "मोज़ेक वायरस के लिए कोई रासायनिक उपचार उपलब्ध नहीं है। वेक्टर नियंत्रण पर ध्यान दें: एफिड्स के खिलाफ इमिडाक्लोप्रिड (0.3ml/L) छिड़कें।",
+      "preventive_measures": "प्रमाणित वायरस-मुक्त बीजों का उपयोग करें। एफिड वाहकों को नियंत्रित करें। पौधों के पास तंबाकू के उपयोग से बचें।",
+      "severity_level": "high"
+    },
+    "mr": {
+      "organic_treatment": "संक्रमित झाडे काढून नष्ट करा. निरोगी झाडे हाताळण्यापूर्वी दूध किंवा साबणाच्या द्रावणाने हात आणि साधने धुवा.",
+      "chemical_treatment": "मोझॅक विषाणूवर कोणताही रासायनिक उपचार उपलब्ध नाही. वेक्टर नियंत्रणावर लक्ष केंद्रित करा: माव्यांविरुद्ध इमिडाक्लोप्रिड (0.3ml/L) फवारा.",
+      "preventive_measures": "प्रमाणित विषाणूमुक्त बियाणे वापरा. माव्या वाहकांना नियंत्रित करा. झाडांजवळ तंबाखूचा वापर टाळा.",
+      "severity_level": "high"
+    },
+    "reference_urls": [
+      "https://www.britannica.com/science/mosaic-plant-disease",
+      "https://www.planetnatural.com/pest-problem-solver/plant-disease/mosaic-virus/"
+    ]
+  }
+}
