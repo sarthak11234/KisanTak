@@ -19,13 +19,18 @@ messenger = get_messaging_provider()
 
 async def _handle_image_message(phone: str, media_url: str, language: str):
     """Process an incoming leaf image and send back diagnosis."""
+    print(f"[CALLBACK] 🔥 Received image from {phone}... URL: {media_url}", flush=True)
     try:
         # 1. Download image from WAHA
+        print("[CALLBACK] Downloading image...", flush=True)
         image_bytes = await download_image(media_url, api_key=WAHA_API_KEY)
+        print("[CALLBACK] Image downloaded successfully.", flush=True)
 
         # 2. Run AGRIFOLD inference
+        print("[CALLBACK] Running ML inference...", flush=True)
         weights_path = MODEL_WEIGHTS_PATH if Path(MODEL_WEIGHTS_PATH).exists() else None
         result = diagnose(image_bytes, weights_path=weights_path)
+        print(f"[CALLBACK] Inference complete: {result.disease_name}", flush=True)
 
         # 3. Get remedy and format message
         engine = get_remedy_engine()
@@ -39,20 +44,36 @@ async def _handle_image_message(phone: str, media_url: str, language: str):
         await messenger.send_text(phone, message)
 
         # 5. Send heatmap image
+        print("[CALLBACK] Generating heatmap...", flush=True)
         heatmap_bytes = image_to_bytes(result.heatmap_image)
+        
+        # Save to static directory to bypass WAHA Plus restrictions on Base64 uploads
+        import uuid
+        filename = f"{uuid.uuid4().hex}.jpg"
+        static_path = Path(__file__).parent.parent / "static" / filename
+        static_path.write_bytes(heatmap_bytes)
+        
+        # Use host.docker.internal so the WAHA container can reach the FastAPI server
+        heatmap_url = f"http://host.docker.internal:8000/static/{filename}"
+        
         caption_map = {
             "en": f"🔍 AI Heatmap — {result.disease_name.replace('_', ' ')} ({round(result.confidence * 100, 1)}%)",
             "hi": f"🔍 AI हीटमैप — {result.disease_name.replace('_', ' ')} ({round(result.confidence * 100, 1)}%)",
             "mr": f"🔍 AI हीटमॅप — {result.disease_name.replace('_', ' ')} ({round(result.confidence * 100, 1)}%)",
         }
         caption = caption_map.get(language, caption_map["en"])
-        await messenger.send_image_bytes(phone, heatmap_bytes, caption=caption)
+        
+        print(f"[CALLBACK] Sending heatmap URL to WAHA: {heatmap_url}", flush=True)
+        await messenger.send_image(phone, heatmap_url, caption=caption)
 
         # 6. Update session
         session_manager.record_diagnosis(phone, result.disease_name)
         session_manager.update_state(phone, FarmerState.IDLE)
 
     except Exception as e:
+        import traceback
+        print(f"[CALLBACK] ❌ ERROR in image processing: {e}", flush=True)
+        
         error_messages = {
             "en": f"⚠️ Sorry, I couldn't analyze your image. Please try again with a clear photo of the leaf.\nError: {str(e)[:100]}",
             "hi": f"⚠️ क्षमा करें, मैं आपकी तस्वीर का विश्लेषण नहीं कर सका। कृपया पत्ती की स्पष्ट तस्वीर के साथ पुनः प्रयास करें।",
@@ -167,9 +188,17 @@ async def waha_webhook(request: Request, background_tasks: BackgroundTasks):
 
     # Check for media (image)
     has_media = payload.get("hasMedia", False)
-    media_url = payload.get("mediaUrl", "")
+    
+    # WAHA puts url inside a "media" dictionary
+    media_dict = payload.get("media", {})
+    media_url = media_dict.get("url", "") if isinstance(media_dict, dict) else ""
+    
+    # Fallback to older WAHA format if it exists
+    if not media_url:
+        media_url = payload.get("mediaUrl", "")
 
     if has_media and media_url:
+        print(f"[CALLBACK] 🔥 Proceeding to process image from {phone}", flush=True)
         # Process image in background to respond to webhook quickly
         background_tasks.add_task(_handle_image_message, phone, media_url, language)
         return {"status": "processing", "type": "image"}

@@ -65,7 +65,8 @@ class WAHAProvider(WhatsAppProvider):
         """Normalize phone to WAHA format (e.g., '919876543210@c.us')."""
         # Strip +, spaces, dashes
         cleaned = phone.replace("+", "").replace(" ", "").replace("-", "")
-        if not cleaned.endswith("@c.us"):
+        # Don't append @c.us if it already contains @ (like @g.us or @lid)
+        if "@" not in cleaned:
             cleaned = f"{cleaned}@c.us"
         return cleaned
 

@@ -31,7 +31,7 @@ async def download_image(url: str, api_key: str = "") -> bytes:
     """
     headers = {}
     if api_key:
-        headers["Authorization"] = f"Bearer {api_key}"
+        headers["X-Api-Key"] = api_key
 
     async with httpx.AsyncClient(timeout=30.0) as client:
         response = await client.get(url, headers=headers)
